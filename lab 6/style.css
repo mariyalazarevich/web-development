@@ -1,0 +1,49 @@
+html {
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  header {
+    background: rgb(52, 206, 142);
+    height: 100px;
+  }
+
+  h1 {
+    text-align: center;
+    color: white;
+    line-height: 100px;
+    margin: 0;
+  }
+
+  article {
+    padding: 10px;
+    margin: 10px;
+    background: rgba(16, 233, 215, 0.178);
+    flex-grow: 1;
+  }
+  .flexbox1 {
+    display: flex;
+    padding: 5px 0px 5px 15px;
+  }
+  .flexbox2 {
+    display: flex;
+    flex-direction: column-reverse;
+    width: 33%;
+  }
+  .flexbox3 {
+    display: flex;
+    flex-wrap: wrap;
+    width: 66%;
+  }
+  .flexbox3 article{
+    flex-basis: 33%;
+  }
+  .flexbox23{
+    display: flex;
+    flex-direction: row-reverse;
+  }

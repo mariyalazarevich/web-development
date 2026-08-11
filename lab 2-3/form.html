@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Анкета</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div class="divtable">
+        <table border="1">
+            <thead>
+                <tr>
+                    <td></td>
+                    <th>Гарри Поттер и Узник Азкабана</th>
+                    <th>Блондинка в законе</th>
+                    <th>Интерстеллар</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>Год</th>
+                    <td>2004</td>
+                    <td>2001</td>
+                    <td>2014</td>
+                </tr>
+                <tr>
+                    <th>Длительность</th>
+                    <td>2 ч 22 мин</td>
+                    <td>1 ч 36 мин</td>
+                    <td>2 ч 49 мин</td>
+                </tr>
+                <tr>
+                    <th>Страна</th>
+                    <td>США, Великобритания</td>
+                    <td>США</td>
+                    <td>США, Великобритания, Канада</td>
+                </tr>
+                <tr>
+                    <th>Режиссер</th>
+                    <td>Альфонсо Куарон</td>
+                    <td>Роберт Лукетич</td>
+                    <td>Кристофер Нолан</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+
+
+
+    </p>
+    <main>
+        <form action="" method="get" class="form-example">
+            <fieldset>
+                <legend><strong>Заполните информацию о себе</strong></legend>
+                <div class="form-example">
+                    <label for="name", class="inputlabel">Введите ваше имя:</label>
+                    <input type="text", name="name", class="inputfield" />
+                </div>
+                <div class="form-example">
+                    <label for="pass", class="inputlabel">Введите пароль:</label>
+                    <input type="password", name="pass", class="inputfield" />
+                </div>
+                <div class="form-example">
+                    <label for="email", class="inputlabel">Введите адрес почты:</label>
+                    <input type="email", name="email", class="inputfield" />
+                </div>
+                <div class="form-example">
+                    <label for="tel", class="inputlabel">Введите номер телефона:</label>
+                    <input type="tel", name="tel", class="inputfield" />
+                </div>
+            </fieldset>
+            <p>
+
+
+
+            </p>
+            <fieldset>
+                <legend><strong>Выберите понравившийся фильм</strong></legend>
+                <div class="choice">
+                    <input type="radio" name="answer" value="hp">
+                    Гарри Поттер и Узник Азкабана
+                </div>
+                <div class="choice">
+                    <input type="radio" name="answer" value="lb">
+                    Блондинка в законе
+                </div>
+                <div class="choice">
+                    <input type="radio" name="answer" value="in">
+                    Интерстеллар
+                </div>
+            </fieldset>
+            <p>
+
+
+
+            </p>
+            <fieldset>
+                <legend><strong>Выберите любимые жанры</strong></legend>
+                <div class="choice">
+                    <input type="checkbox" name="answer" value="adv">
+                    Приключения
+                </div>
+                <div class="choice">
+                    <input type="checkbox" name="answer" value="fan">
+                    Фэнтези
+                </div>
+                <div class="choice">
+                    <input type="checkbox" name="answer" value="dram">
+                    Драма
+                </div>
+                <div class="choice">
+                    <input type="checkbox" name="answer" value="com">
+                    Комедия
+                </div>
+                <div class="choice">
+                    <input type="checkbox" name="answer" value="fant">
+                    Фантастика
+                </div>
+            </fieldset>
+            <p>
+
+
+
+            </p>
+            <fieldset>
+                <legend><strong>Введите ваш любимый фильм / сериал</strong></legend>
+                <div>
+                    <textarea rows="2" class="textinput"></textarea>
+                </div>
+                <div>
+                    <label for="file", class="lablefile">Вы можете загузить постер вашего любимого фильма / сериала:</label>
+                    <input type="file", name="file", class="fileinput"/>
+                </div>
+            </fieldset>
+            <p>
+
+
+
+            </p>
+            <div>
+                <input type="reset" value="Reset" class="button"/>
+                <input type="submit" value="Submit" class="button"/>
+            </div>
+        </form>
+    </main>
+
+</body>
+
+</html>

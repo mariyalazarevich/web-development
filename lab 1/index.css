@@ -1,0 +1,44 @@
+* {
+    font-family: "Comforta";
+}
+p {
+    color: gray;
+    font-size: large;
+}
+li {
+    font-size: large;
+    color: black;
+}
+a:link {
+    text-decoration: none;
+    color: black;
+}
+a:visited {
+    text-decoration: none;
+    color: black;
+}
+a:active {
+    text-decoration: underline;
+    color: black;
+}
+a:hover {
+    text-decoration: underline;
+    color: black;
+}
+.image-container {
+    text-align: center; 
+    width: 100%;
+    margin: 0 auto; 
+}   
+.image-container img {
+    display: inline-block;
+    vertical-align: middle; 
+    margin: 40 px; 
+    width: 32%; 
+    height: auto; 
+    border-radius: 10px;
+}
+@font-face {
+    font-family: "Comforta";
+    src: url("/ofont.ru_ankchiddjgmbalc.ttf");
+}
